@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="mirino.vcxproj" Id="2503791e-e161-4b95-b91b-aae71c45c716" />
+</Solution>
